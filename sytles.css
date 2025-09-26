@@ -1,0 +1,86 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to top right, #ffe5ec, #fff1c1);
+  color: #333;
+  text-align: center;
+}
+
+header {
+  padding: 20px;
+  background-color: #ff6f91;
+  color: white;
+}
+
+.logo {
+  font-size: 2.5em;
+  font-weight: bold;
+}
+
+header h2 {
+  margin-top: 10px;
+  font-size: 1.2em;
+  letter-spacing: 1px;
+}
+
+.fruit-stand {
+  margin: 40px auto;
+  max-width: 600px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+.canopy {
+  background: repeating-linear-gradient(
+    45deg,
+    #ff4d6d,
+    #ff4d6d 20px,
+    #ffffff 20px,
+    #ffffff 40px
+  );
+  color: #333;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 8px 8px 0 0;
+  font-size: 1.2em;
+}
+
+.tables {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  font-size: 2em;
+}
+
+.table {
+  background-color: #fefefe;
+  border: 2px dashed #ffb3c6;
+  border-radius: 10px;
+  padding: 10px;
+  width: 40%;
+}
+
+.ver-btn {
+  background-color: #ff6f91;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1em;
+  border-radius: 25px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.ver-btn:hover {
+  background-color: #ff4d6d;
+}
+
+footer {
+  margin-top: 40px;
+  padding: 10px;
+  background-color: #fff0f5;
+  font-size: 0.9em;
+}
